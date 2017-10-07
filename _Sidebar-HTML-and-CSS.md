@@ -1,1 +1,1 @@
-Side bar
+[Swedish-Vietnamese dictionary](http://www.vlexikon.com/)
