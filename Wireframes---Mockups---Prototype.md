@@ -1,0 +1,2 @@
+![UX Sum-up](/images/ux-table.jpg "UX Sum-up")
+* [Mockups vs. Wireframes vs. Prototype. Which one to use when?](https://blog.prototypr.io/mockups-vs-wireframes-vs-prototype-which-one-to-use-when-1f8e0cea957f)
