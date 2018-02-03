@@ -1,0 +1,2 @@
+- [Git book](https://git-scm.com/book/)
+- [Atlassian.com](https://www.atlassian.com/git/tutorials/what-is-git)
