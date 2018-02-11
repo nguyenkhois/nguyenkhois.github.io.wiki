@@ -1,0 +1,1 @@
+* [Promise trong JavaScript](http://eitguide.net/promise-trong-javascript/)
